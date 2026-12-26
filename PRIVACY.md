@@ -20,7 +20,7 @@ You may enter or generate:
 - derived statistics and insights (for example, clean time, estimated cigarettes avoided, estimated money kept, trigger counts, time-of-day clusters, garden state, and earned points);
 - preferences such as appearance, theme, language, and whether local pattern reminders are enabled.
 
-This information is stored in the app's protected local container. A small summary is mirrored in the shared app container used only by the app and its own WidgetKit extension so that widgets and Live Activities can show current progress. The app excludes its user-data stores from device backups where the operating system supports that setting.
+This information is stored in the app's protected local container. The main local data file is excluded from device backups where the operating system supports that setting. A small summary is mirrored in the shared app container used only by the app and its own WidgetKit extension so that widgets and Live Activities can show current progress; that small summary follows your device's iOS backup settings.
 
 We do not collect precise or coarse location, contacts, photos, health records, advertising identifiers, or a list of the other apps on your device. No account or email address is required.
 
